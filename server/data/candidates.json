@@ -1,0 +1,24 @@
+{
+  "president": [
+    { "id": "pres_1", "name": "Candidate A", "flat": "Flat 101" },
+    { "id": "pres_2", "name": "Candidate B", "flat": "Flat 205" },
+    { "id": "pres_3", "name": "Candidate C", "flat": "Flat 309" }
+  ],
+  "vice_president": [
+    { "id": "vp_1", "name": "Candidate D", "flat": "Flat 112" },
+    { "id": "vp_2", "name": "Candidate E", "flat": "Flat 214" },
+    { "id": "vp_3", "name": "Candidate F", "flat": "Flat 318" }
+  ],
+  "secretary": [
+    { "id": "sec_1", "name": "Candidate G", "flat": "Flat 120" },
+    { "id": "sec_2", "name": "Candidate H", "flat": "Flat 220" },
+    { "id": "sec_3", "name": "Candidate I", "flat": "Flat 320" }
+  ],
+  "treasurer": [
+    { "id": "tre_1", "name": "Candidate J", "flat": "Flat 202" },
+    { "id": "tre_2", "name": "Candidate K", "flat": "Flat 302" },
+    { "id": "tre_3", "name": "Candidate L", "flat": "Flat 402" }
+  ]
+}
+
+
